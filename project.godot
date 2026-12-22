@@ -1,0 +1,33 @@
+; Dust Frontline - original Android tactical FPS
+config_version=5
+
+[application]
+config/name="Dust Frontline"
+config/description="Мобильный тактический FPS в духе классических командных шутеров"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.12, 0.14, 0.16, 1)
+
+[physics]
+3d/default_gravity=18.0
+
+[input]
+move_forward={"deadzone":0.2,"events":[{"type":"InputEventKey","keycode":87}]}
+move_back={"deadzone":0.2,"events":[{"type":"InputEventKey","keycode":83}]}
+move_left={"deadzone":0.2,"events":[{"type":"InputEventKey","keycode":65}]}
+move_right={"deadzone":0.2,"events":[{"type":"InputEventKey","keycode":68}]}
+jump={"deadzone":0.2,"events":[{"type":"InputEventKey","keycode":32}]}
+fire={"deadzone":0.2,"events":[{"type":"InputEventMouseButton","button_index":1}]}
+reload={"deadzone":0.2,"events":[{"type":"InputEventKey","keycode":82}]}
+crouch={"deadzone":0.2,"events":[{"type":"InputEventKey","keycode":67}]}
